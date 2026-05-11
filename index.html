@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autó Nyilvántartó</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1>Autó Nyilvántartó</h1>
+            <nav>
+                <button class="btn btn-nav" onclick="navigateTo('list')">Autók listája</button>
+                <button class="btn btn-primary" onclick="navigateTo('form')">Új autó hozzáadása</button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="app-content">
+    </main>
+
+    <div id="error-toast" class="hidden"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
